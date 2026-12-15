@@ -1,0 +1,20 @@
+{
+  "name": "localpixseek",
+  "version": "1.0.0",
+  "description": "本地图片索引与相似检索：整图向量 + 余弦比对",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "volta": {
+    "node": "22.18.0",
+    "npm": "11.21.3"
+  }
+}
