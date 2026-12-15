@@ -572,11 +572,16 @@ const renderResults = (result) => {
     `命中 ${result.items.length}`,
     `耗时 ${result.elapsedMs}ms`
   ];
-  if (result.items[0]?.weak) parts.push('低于阈值');
   for (const text of parts) {
     const span = document.createElement('span');
     span.textContent = text;
     head.append(span);
+  }
+  if (result.items[0]?.weak) {
+    const note = document.createElement('span');
+    note.className = 'result-weak';
+    note.textContent = '当前无命中：无严格大于阈值的结果，仅显示分数相对较高的至多3张';
+    head.append(note);
   }
 
   const tiles = result.items.map((item, index) => {

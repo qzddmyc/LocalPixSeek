@@ -902,6 +902,12 @@ ul {
   color: var(--ink-muted);
 }
 
+/* 一条命中都没有时单独占一行，用红色说明这是兜底结果而不是命中 */
+.result-head .result-weak {
+  flex-basis: 100%;
+  color: var(--error);
+}
+
 /* ---------------------------------------------------------------- Toast */
 
 .toast {
