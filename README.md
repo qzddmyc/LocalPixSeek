@@ -1,8 +1,14 @@
 # LocalPixSeek 以图搜图
 
-一个零构建的本地以图搜图应用：把图片放进本地文件夹 → 一键生成索引 → 用任意图片检索相似图。
+一个零构建的本地以图搜图服务。
 
-后端只有 `node:http` 与 `sharp`，前端只有 HTML + CSS + JS，没有打包步骤。编码器对整幅画面统计特征，核心算法全部集中在 [lib/core.js](./lib/core.js) 一个文件里。
+基础逻辑：把图片放进本地文件夹 → 对整幅画面统计特征并一键生成索引 → 用任意图片检索相似图。
+
+## 技术栈
+
+前端：HTML + CSS + JS
+
+后端：Node + sharp
 
 ## 启动
 
@@ -17,14 +23,14 @@ npm run start
 
 ```
 .
-├── lib/core.js        核心：编码 / 索引 / 检索 / 生成测试图，全部算法都在这一个文件里
+├── lib/core.js        核心：编码 / 索引 / 检索 / 生成测试图；全部算法均在此文件
 ├── server.js          HTTP 层：静态文件 + JSON API + multipart 解析
 ├── public/
-│   ├── index.html     单页界面
+│   ├── index.html     单页界面，用于交互
 │   ├── styles.css
-│   └── app.js         前端编排（无框架、无构建步骤）
-├── images/            图片库，上传与生成的图片都落在这里
-└── data/index.json    索引文件
+│   └── app.js         前端编排
+├── images/            图片库，上传与生成的图片在此处进行本地存储
+└── data/index.json    索引文件，在此处本地存储
 ```
 
 ## 界面
