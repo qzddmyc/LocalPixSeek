@@ -30,14 +30,26 @@ npm run start
 │   ├── styles.css
 │   └── app.js         前端编排
 ├── images/            图片库，上传与生成的图片在此处进行本地存储
-├── data/index.json    索引文件，在此处本地存储
-│
-└── static-web/        纯前端实现版本，见下
+└── data/index.json    索引文件，在此处本地存储
 ```
 
-## 纯前端版本
+## 其余版本
 
-当前项目存在同一套逻辑的**纯浏览器**实现，不需要 Node 与 `sharp`，仓库地址为：[LocalPixSeek-static_web](https://github.com/qzddmyc/LocalPixSeek-static_web)。
+- [LocalPixSeek-static_web](https://github.com/qzddmyc/LocalPixSeek-static_web)：同一套逻辑的**纯浏览器**实现，不需要 Node 与 `sharp`，存储使用 IndexedDB。
+- [LocalPixSeek-go](https://github.com/qzddmyc/LocalPixSeek-go)：基于 Go 语言开发的版本，存储使用 BadgerDB。
+
+说明：上述两份版本，在此仓库的基础上新增了**文搜图**功能。
+
+> 三个项目的关系如下：
+> 
+> ```mermaid
+> flowchart LR
+>     A["LocalPixSeek"]
+>     B["LocalPixSeek-static_web"]
+>     C["LocalPixSeek-go"]
+>     A -->|"纯前端化 + 新增文搜图"| B
+>     B -->|"使用 Go 语言重构"| C
+> ```
 
 ## 界面
 
