@@ -42,14 +42,7 @@ npm run start
 
 > 三个项目的关系如下：
 > 
-> ```mermaid
-> flowchart LR
->     A["LocalPixSeek"]
->     B["LocalPixSeek-static_web"]
->     C["LocalPixSeek-go"]
->     A -->|"纯前端化 + 新增文搜图"| B
->     B -->|"使用 Go 语言重构"| C
-> ```
+> ![mermaid](.github/images/mermaid.png)
 
 ## 界面
 
